@@ -1,0 +1,3 @@
+student management system
+feature:add student
+feature:display student
